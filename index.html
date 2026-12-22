@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EuropaJoveCoin (EJC) – an educational cryptocurrency written from scratch in C++</title>
+<meta name="description" content="EuropaJoveCoin — an original, educational cryptocurrency and peer-to-peer network written from scratch in C++. Open source, programs for Windows and Linux.">
+<link rel="canonical" href="https://europajovecoin.github.io/">
+<link rel="alternate" hreflang="en" href="https://europajovecoin.github.io/">
+<link rel="alternate" hreflang="pl" href="https://europajovecoin.github.io/pl/">
+<link rel="alternate" hreflang="de" href="https://europajovecoin.github.io/de/">
+<link rel="alternate" hreflang="fr" href="https://europajovecoin.github.io/fr/">
+<link rel="alternate" hreflang="it" href="https://europajovecoin.github.io/it/">
+<link rel="alternate" hreflang="x-default" href="https://europajovecoin.github.io/">
+<meta property="og:title" content="EuropaJoveCoin (EJC) – an educational cryptocurrency written from scratch in C++">
+<meta property="og:description" content="EuropaJoveCoin — an original, educational cryptocurrency and peer-to-peer network written from scratch in C++. Open source, programs for Windows and Linux.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://europajovecoin.github.io/">
+<meta property="og:image" content="https://europajovecoin.github.io/img/byk.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo"><a href="index.html">EuropaJoveCoin</a></div>
+  <p>An educational cryptocurrency and P2P network written from scratch in C++</p>
+</header>
+
+<nav>
+  <a href="index.html" class="aktywny">Home</a>
+  <a href="how-it-works.html">How it works</a>
+  <a href="https://github.com/europajovecoin/europajovecoin">Source code (GitHub)</a>
+</nav>
+
+<div class="langi">
+  <a href="pl/index.html"><img src="flags/pl.svg" alt="PL" class="flag"></a>
+  <a href="index.html" class="aktywny"><img src="flags/gb.svg" alt="EN" class="flag"></a>
+  <a href="de/index.html"><img src="flags/de.svg" alt="DE" class="flag"></a>
+  <a href="fr/index.html"><img src="flags/fr.svg" alt="FR" class="flag"></a>
+  <a href="it/index.html"><img src="flags/it.svg" alt="IT" class="flag"></a>
+</div>
+
+<main>
+  <section id="ejc">
+    <h1>EuropaJoveCoin (EJC)</h1>
+    <p>An original, educational cryptocurrency and peer-to-peer network written from scratch in C++ — its own blockchain, wallets with Ed25519 keys, mining, and transaction propagation between nodes on the network.</p>
+    <p id="zrobione-z-ai">The program — miner and wallet — was built using artificial intelligence.</p>
+    <p><strong>An educational project</strong> — built to learn how blockchain works from the inside. You can't exchange EJC for real money (or buy a coffee with it) — but you'll mine your own blockchain from scratch and know exactly where every "cent" in this system comes from. Satisfaction guaranteed.</p>
+    <p class="uwaga">The project was earlier called EuroJackCoin. It has nothing to do with the Eurojackpot lottery.</p>
+
+    <div class="ramka">
+      <h3>&#9888;&#65039; Important</h3>
+      <ul>
+      <li>This is experimental software running on a small test network. <strong>EJC has no monetary value.</strong></li>
+      <li>The code has not been independently audited.</li>
+      <li>Write down the 12 words of your wallet and keep a copy of the wallet file. Without them nobody can recover your coins.</li>
+      </ul>
+    </div>
+
+    <h3 id="pobierz">&#128190; Download</h3>
+    <div class="pobierz">
+      <a class="badge" href="https://github.com/europajovecoin/europajovecoin/releases/download/v0.36/EuropaJoveCoin_Setup_0.36.exe">&#11015;&#65039; Windows 10 / 11 (64-bit, 42 MB)</a>
+      <a class="badge" href="https://github.com/europajovecoin/europajovecoin/releases/download/v0.36/EuropaJoveCoin_Setup_Win7_0.36.exe">&#11015;&#65039; Windows 7 (32-bit, 14 MB)</a>
+      <a class="badge" href="https://github.com/europajovecoin/europajovecoin/releases/download/v0.36/EuropaJoveCoin-0.36-x86_64.AppImage">&#11015;&#65039; Linux (64-bit, AppImage, 34 MB)</a>
+    </div>
+    <p class="uwaga">Windows: the program is not digitally signed, so you may see “Windows protected your PC”. Choose “More info”, then “Run anyway”. Some antivirus programs flag mining software as unwanted.</p>
+    <p class="uwaga">Linux: Ubuntu 22.04 or newer. In the file properties, allow it to run as a program.</p>
+
+    <h3 id="sumy">&#128269; Check the file</h3>
+    <p class="uwaga">The files are not signed, so compare the SHA-256 checksum of the downloaded file with the one below (and with the one shown next to the file on the GitHub release page). Windows: <code>certutil -hashfile FILE SHA256</code> · Linux: <code>sha256sum FILE</code>.</p>
+    <table class="sumy">
+      <tr><td>EuropaJoveCoin-0.36-x86_64.AppImage</td><td><code>78c51c34c2d15203a4251535192350ca6d0e9b925f057b9b2e5d68ded386580d</code></td></tr>
+      <tr><td>EuropaJoveCoin_Setup_0.36.exe</td><td><code>1e26ae9e112421ebc51fbb56d19956ab15fb185158e7a4baa27876bdfc94ac5a</code></td></tr>
+      <tr><td>EuropaJoveCoin_Setup_Win7_0.36.exe</td><td><code>fff73e2864ae9dc80fe2b0bef3751c9e21af382bb7477ef61eb89e9b444b8911</code></td></tr>
+    </table>
+
+    <h3 id="kod">&#128187; Source code</h3>
+    <p>The full source code — the program, the seed server, the tests and the protocol documentation — is public on GitHub. Build instructions are in <code>docs/BUILDING.md</code>, how to report a security problem is in <code>SECURITY.md</code>, and the license is in the file <code>LICENSE</code>.</p>
+    <div class="pobierz">
+      <a class="badge" href="https://github.com/europajovecoin/europajovecoin">Source code on GitHub</a>
+      <a class="badge" href="https://github.com/europajovecoin/europajovecoin/issues">Questions and bug reports</a>
+    </div>
+
+    <h3 id="portfel-android">&#128241; Android wallet — in development</h3>
+    <p>The EuropaJoveCoin app for your phone (Android 8 or newer).</p>
+    <ul>
+      <li>check your balance, send and receive EJC</li>
+      <li>create a new wallet or restore yours from 12 words</li>
+      <li>your 12 words never leave the phone</li>
+      <li>mining stays in the computer program</li>
+    </ul>
+    <a class="badge" href="how-it-works.html">&#10067; How it works</a>
+  </section>
+
+</main>
+
+<footer>
+  © 2026 EuropaJoveCoin · Source code on GitHub: <a href="https://github.com/europajovecoin/europajovecoin">github.com/europajovecoin/europajovecoin</a>
+</footer>
+
+</body>
+</html>

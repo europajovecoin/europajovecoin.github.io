@@ -1,0 +1,95 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', system-ui, sans-serif; background: #0D0D0D; color: #E0E0E0; }
+
+/* Naglowek: brazowy byk na tle nocnej Warszawy */
+header {
+  min-height: clamp(300px, 44vw, 560px);
+  padding: 28px 20px 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0.70), rgba(0,0,0,0.05) 50%, rgba(13,13,13,0.55) 100%),
+              url(img/byk.webp) center 34% / cover no-repeat;
+  text-align: center;
+}
+header .logo { font-size: 2.6em; font-weight: bold; color: #fff; letter-spacing: 2px; }
+header .logo a { color: inherit; text-decoration: none; }
+header p { margin-top: 12px; font-size: 1.1em; color: #F3DDB0; }
+header .logo, header p { text-shadow: 0 2px 10px #000, 0 0 4px #000; }
+@media (max-width: 600px) {
+  header .logo { font-size: 2em; }
+  header { background-position: 50% 30%; min-height: 330px; background-image: linear-gradient(180deg, rgba(0,0,0,0.80), rgba(0,0,0,0.15) 55%, rgba(13,13,13,0.55) 100%), url(img/byk.webp); }
+  header p { font-size: 0.95em; }
+  .badge { padding: 12px 20px; letter-spacing: 0; }
+  table.sumy tr { display: block; padding: 6px 0; border-bottom: 1px solid #3a2a10; }
+  table.sumy td { display: block; border: 0; padding: 2px 0; white-space: normal; }
+  table.wyniki th, table.wyniki td { padding: 8px 4px; font-size: 0.9em; }
+}
+
+nav {
+  background: #17120A;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 14px;
+  border-bottom: 2px solid #8C5A14;
+  flex-wrap: wrap;
+}
+nav a { color: #D9A441; text-decoration: none; font-size: 0.95em; letter-spacing: 1px; }
+nav a:hover, nav a.aktywny { color: #fff; }
+
+main { max-width: 900px; margin: 50px auto; padding: 0 20px; }
+
+section { margin-bottom: 50px; }
+section h1, section h2 {
+  font-size: 1.4em; color: #E6B65A;
+  border-left: 4px solid #B8801F;
+  padding-left: 14px;
+  margin-bottom: 16px;
+}
+section h3 { font-size: 1.1em; color: #E0E0E0; margin: 22px 0 8px; }
+section p { line-height: 1.8; color: #BDBDBD; margin-bottom: 12px; }
+ul { margin-left: 20px; color: #BDBDBD; line-height: 1.9; margin-bottom: 12px; }
+a { color: #E6B65A; }
+code { background: #1c1c1c; color: #E6B65A; padding: 1px 6px; border-radius: 4px; font-size: 0.92em; word-break: break-all; }
+
+.badge {
+  display: inline-block;
+  margin-top: 24px;
+  padding: 14px 30px;
+  background: #8C5A14;
+  color: #fff;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1em;
+  letter-spacing: 1px;
+  transition: background 0.2s;
+}
+.badge:hover { background: #A86F1C; }
+
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #17120A;
+  color: #7a7a7a;
+  font-size: 0.85em;
+  border-top: 1px solid #8C5A14;
+}
+footer a { color: #D9A441; }
+
+.langi { display: flex; gap: 14px; justify-content: center; align-items: center; margin-top: 14px; }
+.langi a { display: inline-flex; opacity: 0.55; transition: opacity 0.2s, transform 0.2s; }
+.langi a.aktywny, .langi a:hover { opacity: 1; transform: scale(1.15); }
+.langi img.flag { width: 24px; height: 17px; border-radius: 2px; box-shadow: 0 0 0 1px rgba(255,255,255,0.15); display: block; }
+
+table.wyniki { width: 100%; border-collapse: collapse; margin: 10px 0 20px; }
+table.wyniki th, table.wyniki td { padding: 10px 8px; text-align: left; border-bottom: 1px solid #3a2a10; color: #BDBDBD; }
+table.wyniki th { color: #E6B65A; font-weight: normal; font-size: 0.9em; }
+
+table.sumy { width: 100%; border-collapse: collapse; margin: 6px 0 16px; font-size: 0.9em; }
+table.sumy td { padding: 8px 6px; border-bottom: 1px solid #3a2a10; color: #BDBDBD; vertical-align: top; }
+table.sumy td:first-child { white-space: nowrap; color: #E0E0E0; }
+
+.pobierz { display: flex; flex-wrap: wrap; gap: 12px; margin: 14px 0 18px; }
+.pobierz .badge { margin-top: 0; }
+section p.uwaga { font-size: 0.9em; }
+.ramka { border: 1px solid #8C5A14; background: #17120A; border-radius: 12px; padding: 6px 22px 10px; margin: 20px 0 8px; }
+.ramka h3 { margin-top: 14px; color: #E6B65A; }
